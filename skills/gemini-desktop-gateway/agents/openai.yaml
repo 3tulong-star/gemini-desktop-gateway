@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gemini Desktop Gateway"
+  short_description: "Ask the Gemini Mac app and recover interrupted requests"
+  default_prompt: "Use $gemini-desktop-gateway to check the local Gemini app and send my request."
